@@ -1,0 +1,10 @@
+{
+  "name": "cjm1110",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy && node scripts/on.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
